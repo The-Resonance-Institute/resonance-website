@@ -74,7 +74,7 @@ const trilogies: Trilogy[] = [
     books: [
       { n: 7, title: "The Sands of Life", scale: "The self" },
       { n: 8, title: "The Two Clocks", scale: "The community" },
-      { n: 9, title: "The Eras of Civilization", scale: "The world" },
+      { n: 9, title: "The Eras of Civilizations", scale: "The world" },
     ],
   },
   {

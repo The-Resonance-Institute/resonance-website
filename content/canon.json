@@ -96,7 +96,7 @@
       "heading": "TRILOGY III · THE TIME TRILOGY",
       "summary": [
         "The Time Trilogy turns the series toward the condition no act of leadership can escape: everything happens inside time.",
-        "Its three books examine time at three scales. Book VII, The Sands of Life, asks how a single life inhabits finite hours. Book VIII, The Two Clocks, asks how institutions organize time without allowing schedules to become forms of violence. Book IX, The Eras of Civilization, asks how peoples and cultures live inside rhythms that exceed individual lives and even institutional memory.",
+        "Its three books examine time at three scales. Book VII, The Sands of Life, asks how a single life inhabits finite hours. Book VIII, The Two Clocks, asks how institutions organize time without allowing schedules to become forms of violence. Book IX, The Eras of Civilizations, asks how peoples and cultures live inside rhythms that exceed individual lives and even institutional memory.",
         "Across all three books, seven custodies recur: Breath, Attention, Pattern, Margin, Memory, Threshold, and Bequest. Breath is the first measure of presence. Attention determines what receives the scarce currency of an hour. Pattern turns repeated days into architecture. Margin protects the unused capacity from which judgment and renewal arise. Memory connects one moment to another without requiring the past to govern the future. Threshold marks the crossings after which time cannot simply be returned to its prior state. Bequest asks what passes forward when the current keeper is gone.",
         "At institutional scale, the trilogy introduces its central duet: Chronos and Kairos. Chronos measures, sequences, schedules, and coordinates. Kairos recognizes the opening in which the measured hour must yield to proportion, judgment, mercy, or opportunity. Neither clock is sufficient alone.",
         "At civilizational scale, the same question becomes historical: can calendars, laws, markets, infrastructures, rituals, and inherited systems keep time in ways human bodies and future generations can live within?",
@@ -127,7 +127,7 @@
       "bookSlugs": [
         "the-sands-of-life",
         "the-two-clocks",
-        "the-eras-of-civilization"
+        "the-eras-of-civilizations"
       ]
     },
     {
@@ -437,15 +437,15 @@
     },
     {
       "n": 9,
-      "slug": "the-eras-of-civilization",
-      "title": "The Eras of Civilization",
+      "slug": "the-eras-of-civilizations",
+      "title": "The Eras of Civilizations",
       "subtitle": "Time and the World · Eras",
       "scale": "The world",
       "trilogySlug": "time",
       "trilogyName": "Time",
       "cover": "/covers/book9.jpg",
       "description": [
-        "The Eras of Civilization completes the Time Trilogy by extending the inquiry beyond the individual life and the institution into historical time itself.",
+        "The Eras of Civilizations completes the Time Trilogy by extending the inquiry beyond the individual life and the institution into historical time itself.",
         "Civilizations create clocks larger than clocks. Calendars, market hours, public rituals, transport systems, workweeks, legal deadlines, broadcast signals, infrastructures, seasons of obligation, and inherited narratives all teach populations how to move through time. These systems can coordinate millions of lives with extraordinary precision. They can also become cruel when the measure forgets the bodies, landscapes, histories, and differences it was created to serve.",
         "The seven custodies return at the longest scale. Breath becomes the felt rhythm of a people. Attention becomes public priority. Pattern becomes civic habit and institutional arrangement. Margin becomes resilience within systems that cannot run forever at maximum load. Memory becomes history and archive. Threshold becomes era change. Bequest becomes what one age leaves to another.",
         "The book treats historical reform with restraint. New temporal systems often bring wound and blessing together. The ethical question is not whether civilization should measure time but whether its measures remain proportionate, revisable, and merciful.",
@@ -461,7 +461,7 @@
           "“This is all we promised. This is all to keep.”",
           "“One exact act now: before the light turns, walk to the nearest threshold under your care and remove the smallest tax that calls itself necessity; slide the bench a palm from the door so knees are not billed for arrival; raise one word on the nearest notice by a point so an elder can agree without borrowing eyes; open the window to four fingers so weather proofs your certainty; fill the cup and set it by the bell; then write the hour in a hand a stranger could trust and lower the latch as if returning a borrowed instrument, so the century beginning in someone else’s ribs will find your room already kind.”"
         ],
-        "source": "The Eras of Civilization, Book IX"
+        "source": "The Eras of Civilizations, Book IX"
       },
       "pullQuote": "“On time, without cruelty.”",
       "relationship": [

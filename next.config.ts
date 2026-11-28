@@ -76,6 +76,13 @@ const nextConfig: NextConfig = {
         destination: "/resonance/book/the-two-clocks",
         permanent: true,
       },
+      // Book IX is "The Eras of Civilizations", plural, on the operator's word (2026-11-28), matching
+      // its YouTube playlist. The singular path was live and in the sitemap, so it forwards for good.
+      {
+        source: "/resonance/book/the-eras-of-civilization",
+        destination: "/resonance/book/the-eras-of-civilizations",
+        permanent: true,
+      },
       // BOOKS-FIRST PIVOT, 2026-09-19. The open letter, the compliance page and the MORIS wing were
       // removed and archived. Google has crawled all of these, so they forward to the series rather
       // than going dark across fifteen paths at once. TEMPORARY, every one of them: the material is
