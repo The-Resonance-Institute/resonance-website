@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { share } from "@/lib/share";
-import { screenProjects } from "@/lib/screen";
 
 // BOOKS-FIRST PIVOT, 2026-09-19. This page led with an open letter and then gave MORIS and the
 // series equal cards, with MORIS carrying the accent and the heavier border. The site became a
@@ -162,44 +161,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* FILM & TV, 2026-11-04 (the operator: the screen work and Pivot Labs were buried). Its own
-              card, the full width of the grid, with the four projects' key art in a row so a producer
-              sees them without a click, and Pivot Labs offered first because it can be watched now. */}
-          <div className={`${card} sm:col-span-2`}>
-            <p className={eyebrow}>Film &amp; TV</p>
-            <h3 className={heading}>An animated series, and four original projects</h3>
-            <p className={lead}>
-              Pivot Labs, an animated mockumentary, is on YouTube now, all five seasons. AEGIS, The Unfinished, Alma
-              Mater and The Alcott are written for film and television, with pitch materials on
-              request.
-            </p>
-            <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
-              {screenProjects.map((s) => (
-                <Link
-                  key={s.slug}
-                  href={`/screen#${s.slug}`}
-                  className="block overflow-hidden rounded-lg border border-line transition-opacity hover:opacity-90"
-                >
-                  <Image
-                    src={s.art}
-                    alt={`${s.title}: ${s.tagline}`}
-                    width={1280}
-                    height={720}
-                    sizes="(max-width: 640px) 50vw, 240px"
-                    className="h-auto w-full"
-                  />
-                </Link>
-              ))}
-            </div>
-            <div className="mt-4 flex flex-wrap gap-x-5">
-              <Link href="/screen#pivot-labs" className={go}>
-                Watch Pivot Labs <span aria-hidden>&rarr;</span>
-              </Link>
-              <Link href="/screen" className={go}>
-                The four projects <span aria-hidden>&rarr;</span>
-              </Link>
-            </div>
-          </div>
+          {/* FILM & TV CARD HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"). Restore it from git history (commit before this one). */}
         </div>
       </section>
 

@@ -10,11 +10,15 @@ import { CHANNEL, seasons } from "@/lib/pivot-labs";
 // to hide it, embrace it." The stills are frames from the show itself, rendered from the same files
 // that make the episodes, so the page shows what a viewer actually sees.
 
-export const metadata: Metadata = share("/pivot-labs", {
+// HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"): unlinked and noindex, out of the sitemap.
+export const metadata: Metadata = {
+  ...share("/pivot-labs", {
   title: "Pivot Labs",
   description:
     "Pivot Labs. Because it's no fun to be serious all the time. An animated mockumentary about a San Francisco startup with thirty days of money left, and VERUS, the AI who quietly keeps it running. Presented by The Resonance Institute. Sponsored by VERUS.",
-});
+}),
+  robots: { index: false, follow: false },
+};
 
 const stills = [
   { src: "/pivot-labs/night-rounds.jpg", alt: "VERUS fixing the espresso machine at 5 a.m.", caption: "5:12 a.m. VERUS does his rounds. Nobody asked him to." },

@@ -837,10 +837,12 @@ def test_the_header_calls_it_the_philosophy_not_the_series():
     # buried"): "Stories" became Novels and Film & TV, and Contact moved to the footer every page
     # carries (see test_the_footer_still_reaches_contact), so the header stays at seven.
     order = [l["href"] for l in links]
+    # FILM & TV HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv
+    # stuff for now on the website", "including pivot labs"): six items.
     assert order == ["/resonance", "/leadership", "/research", "https://www.verusops.com",
-                     "/novels", "/screen", "/about"], f"the header is not the approved menu: {order}"
+                     "/novels", "/about"], f"the header is not the approved menu: {order}"
     assert [l["label"] for l in links] == ["Philosophy", "Leadership", "Research", "VERUS",
-                                           "Novels", "Film & TV", "About"], links
+                                           "Novels", "About"], links
 
     stale = []
     for rel in ("app/resonance/page.tsx", "app/about/page.tsx",

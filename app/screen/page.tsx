@@ -12,11 +12,15 @@ import { seasons } from "@/lib/pivot-labs";
 // studios: key art, format, tagline, the hook, and what is written. The one action for a project is
 // "Request the pitch". The decks, bibles and scripts are never on the site; see lib/screen.ts.
 
-export const metadata: Metadata = share("/screen", {
+// HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"): unlinked and noindex, out of the sitemap.
+export const metadata: Metadata = {
+  ...share("/screen", {
   title: "Film & TV",
   description:
     "Pivot Labs, an animated mockumentary on YouTube, and four original projects for film and television by C. T. Herndon: AEGIS, The Unfinished, Alma Mater and The Alcott.",
-});
+}),
+  robots: { index: false, follow: false },
+};
 
 // FIVE SEASONS, 2026-11-18: one button to start at Season 1, and the rest are a click away on
 // /pivot-labs#seasons. Both read lib/pivot-labs.ts.

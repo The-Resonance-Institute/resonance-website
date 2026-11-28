@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import { share } from "@/lib/share";
 import { amazon, aegis, apex, unresolved, type Novel, type NovelSeries } from "@/lib/novels";
 
+const SHOW_SCREEN = false;
+
 // NOVELS, 2026-11-04 (the approved build map). Every book, grouped by the name on its cover: C. T.
 // Herndon for the Unresolved trilogy, and Jack Maddox, named openly as his pen name for thrillers
 // (the operator's decision of 2026-11-04), for AEGIS and APEX. The one action is buy on Amazon, and
@@ -46,7 +48,8 @@ function SeriesHeader({ series }: { series: NovelSeries }) {
       <h3 className="mt-2 font-serif text-2xl text-ink">{series.name}</h3>
       <p className="mt-2 font-serif text-lg font-light italic text-ink">{series.tagline}</p>
       <p className="mt-3 leading-relaxed text-muted">{series.summary}</p>
-      {series.screen && (
+      {/* HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"): the On screen links are off. */}
+      {SHOW_SCREEN && series.screen && (
         <Link href={series.screen.href} className={`${buy} mt-2`}>
           On screen: {series.screen.label} <span aria-hidden>&rarr;</span>
         </Link>

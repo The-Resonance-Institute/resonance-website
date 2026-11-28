@@ -93,18 +93,7 @@ export default function About() {
             </Link>
             : the Unresolved trilogy, and the AEGIS and APEX thrillers written as Jack Maddox.
           </li>
-          <li>
-            <Link href="/screen" className={link}>
-              Original projects for film and television
-            </Link>
-            , four of them, each written.
-          </li>
-          <li>
-            <Link href="/pivot-labs" className={link}>
-              Pivot Labs
-            </Link>
-            , an animated mockumentary about a startup with thirty days of money left, sponsored by VERUS.
-          </li>
+          {/* The film and TV projects and Pivot Labs: HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"). */}
         </ul>
         <p>
           It is not a lab and takes no venture funding. It is a private
@@ -135,7 +124,6 @@ export default function About() {
           ["/research", "Research"],
           ["https://www.verusops.com", "VERUS"],
           ["/novels", "Novels"],
-          ["/screen", "Film & TV"],
         ].map(([href, label]) => {
           const pill =
             "inline-flex items-center gap-1.5 rounded-full border border-line px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent";

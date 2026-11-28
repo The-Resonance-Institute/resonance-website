@@ -36,12 +36,12 @@ const staticRoutes: { path: string; priority: number }[] = [
   // VERUS MOVED TO ITS OWN SITE, 2026-10-17: its pages are at www.verusops.com, which lists them in its own
   // sitemap, and the old /verus addresses forward there (next.config.ts), so none is listed here.
   // PIVOT LABS, 2026-10-22: the Institute's animated mockumentary, in the header beside VERUS.
-  { path: "/pivot-labs", priority: 0.8 },
+  // /pivot-labs HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs").
   // THE REBUILD, 2026-11-04 (the approved build map): three new pages. /leadership holds the four
   // books for working leaders; /novels and /screen sit with Pivot Labs under Stories.
   { path: "/leadership", priority: 0.9 },
   { path: "/novels", priority: 0.8 },
-  { path: "/screen", priority: 0.8 },
+  // /screen HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs").
   { path: "/resonance", priority: 0.9 },
   { path: "/about", priority: 0.6 },
   { path: "/contact", priority: 0.6 },
