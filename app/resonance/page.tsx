@@ -3,7 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { share } from "@/lib/share";
 import { books as canonBooks, trilogies as canonTrilogies } from "@/lib/canon";
-import { LISTEN_CHANNEL } from "@/lib/listen";
+import { LISTEN_CHANNEL, listening } from "@/lib/listen";
 
 // ONE PAGE, 2026-10-07. This was two: /resonance stated the series line, listed the four trilogies
 // as cards and carried a "first volume" callout, and /resonance/series stated the series line
@@ -134,27 +134,23 @@ export default function Philosophy() {
             </Link>
             .
           </p>
-          {/* LISTEN, 2026-11-20: the first three volumes are read aloud in full on YouTube. Each book's
-              own page carries its playlist; see lib/listen.ts. */}
+          {/* LISTEN, 2026-11-20: the first three volumes went up on YouTube. 2026-11-28: all twelve
+              are there, so this names the whole series and gives the channel its own button. Each
+              book's own page still carries that book's playlist; see lib/listen.ts. The episode
+              count and hours are summed from lib/listen.ts so they cannot drift from it. */}
           <p className="mt-4 max-w-xl leading-relaxed text-muted">
-            The first three volumes, the{" "}
-            <Link
-              href={`/resonance/trilogy/${trilogySlug("Resonance") ?? ""}`}
-              className="text-accent underline decoration-line underline-offset-2 hover:decoration-accent"
-            >
-              Resonance trilogy
-            </Link>
-            , can be heard now, read aloud in full on{" "}
-            <a
-              href={LISTEN_CHANNEL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-accent underline decoration-line underline-offset-2 hover:decoration-accent"
-            >
-              YouTube
-            </a>
-            .
+            All twelve volumes can be heard now, read aloud in full on YouTube:{" "}
+            {listening.reduce((sum, l) => sum + l.episodes, 0)} episodes, more than a
+            hundred hours. Each volume&rsquo;s page links its own playlist.
           </p>
+          <a
+            href={LISTEN_CHANNEL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-ink"
+          >
+            Listen on YouTube <span aria-hidden>&rarr;</span>
+          </a>
         </div>
         <div className="mx-auto w-52 sm:w-full">
           <div className="relative aspect-[2/3] overflow-hidden rounded-xl border border-line shadow-md">

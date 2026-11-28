@@ -39,6 +39,64 @@ export const listening: Listening[] = [
     episodes: 28,
     runtime: "about eight and a half hours",
   },
+  // BOOKS IV TO XII, 2026-11-28: the whole series is on the channel now, one public playlist per
+  // book. Each was checked the same day the way a visitor sees it: every episode listed, playable,
+  // and numbered "(Book N, Episode n)" from 1 with none missing or out of order. Book XII's playlist
+  // is new (PLd3kKYKTaqA8); Book XI's grew to 33 episodes.
+  {
+    n: 4,
+    href: "https://www.youtube.com/playlist?list=PLR5PYI85muJg",
+    episodes: 21,
+    runtime: "about seven hours",
+  },
+  {
+    n: 5,
+    href: "https://www.youtube.com/playlist?list=PLbsPrIsdC7HA",
+    episodes: 28,
+    runtime: "about nine hours",
+  },
+  {
+    n: 6,
+    href: "https://www.youtube.com/playlist?list=PLKwCvIAo2cto",
+    episodes: 35,
+    runtime: "about ten and a half hours",
+  },
+  {
+    n: 7,
+    href: "https://www.youtube.com/playlist?list=PLbkgiq1akiL8",
+    episodes: 36,
+    runtime: "about eleven and a half hours",
+  },
+  {
+    n: 8,
+    href: "https://www.youtube.com/playlist?list=PLF-TDvQjkaQY",
+    episodes: 30,
+    runtime: "about nine hours",
+  },
+  {
+    n: 9,
+    href: "https://www.youtube.com/playlist?list=PLfVCDpoSIt2E",
+    episodes: 29,
+    runtime: "about eight and a half hours",
+  },
+  {
+    n: 10,
+    href: "https://www.youtube.com/playlist?list=PLWOkUNRrAdZI",
+    episodes: 29,
+    runtime: "about ten hours",
+  },
+  {
+    n: 11,
+    href: "https://www.youtube.com/playlist?list=PLXl0FQbh5bEw",
+    episodes: 33,
+    runtime: "about nine and a half hours",
+  },
+  {
+    n: 12,
+    href: "https://www.youtube.com/playlist?list=PLd3kKYKTaqA8",
+    episodes: 27,
+    runtime: "about nine and a half hours",
+  },
 ];
 
 export const listeningFor = (n: number) => listening.find((l) => l.n === n);
