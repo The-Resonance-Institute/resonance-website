@@ -104,6 +104,10 @@ export default function Home() {
               <Link href="/leadership" className={go}>
                 The leadership books <span aria-hidden>&rarr;</span>
               </Link>
+              {/* THE PROGRAM, 2026-11-28, on the operator's word: the page for organizations. */}
+              <Link href="/the-resonant-leader" className={go}>
+                For organizations <span aria-hidden>&rarr;</span>
+              </Link>
             </div>
           </div>
 

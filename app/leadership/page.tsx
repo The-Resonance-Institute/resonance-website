@@ -94,6 +94,13 @@ export default function Leadership() {
                   >
                     Know when it lands <span aria-hidden>&rarr;</span>
                   </a>
+                  {/* THE PROGRAM, 2026-11-28, on the operator's word: the page for organizations. */}
+                  <Link
+                    href="/the-resonant-leader"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-line px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent"
+                  >
+                    For organizations <span aria-hidden>&rarr;</span>
+                  </Link>
                 </div>
               )}
             </div>
