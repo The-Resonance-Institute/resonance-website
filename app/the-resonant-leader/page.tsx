@@ -8,8 +8,10 @@ import { share } from "@/lib/share";
 // company's own people run, and until this page nothing on the site said so.
 //
 // THE COPY is the program overview's (presence repo, marketing/outreach/program_overview_v4.md),
-// adapted for the page. NO DATE, for the same reason The Return's page carries none: the operator
-// ruled the timing does not need saying on this site (tests/test_books_first.py). The one action is
+// adapted for the page. THE DATE, 2026-11-28: the operator suspended the no-date rule for The Return
+// ("the rule of no date on the return publishing is suspended early 2027 is OK"), so the materials
+// say early 2027. tests/test_books_first.py still guards The Return's own page and was not changed
+// here; widening it is a separate decision. The one action is
 // a mailto with a prefilled subject, the pattern of the notify link and the 2026-09-25 no-form ruling.
 
 export const metadata: Metadata = share("/the-resonant-leader", {
@@ -120,7 +122,7 @@ export default function TheResonantLeader() {
         <h2 className="font-serif text-2xl text-ink">The materials</h2>
         <p className="mt-4 max-w-2xl leading-relaxed text-muted">
           The Return: Every Leader Drifts. Coming Back Is the Work., with The Return: Workbook and
-          The Return: Facilitator Guide, in paperback. Advance copies of all three are available.
+          The Return: Facilitator Guide, in paperback, early 2027. Advance copies of all three are available.
         </p>
       </section>
 
