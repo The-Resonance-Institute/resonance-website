@@ -140,6 +140,17 @@ export default function TheReturn() {
           </Link>
           , each drawn from one trilogy of A Living Philosophy.
         </p>
+        {/* THE PROGRAM, 2026-11-28, on the operator's word: the page for organizations. */}
+        <p className="mt-4 max-w-2xl leading-relaxed text-muted">
+          For organizations:{" "}
+          <Link
+            href="/the-resonant-leader"
+            className="text-accent underline decoration-line underline-offset-2 hover:decoration-accent"
+          >
+            The Resonant Leader
+          </Link>
+          , a program built on the book and run by your own people.
+        </p>
       </section>
 
       {/* No author paragraph here. /about already carries it, and repeating it on the one page a

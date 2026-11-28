@@ -10,7 +10,8 @@ import { leadershipBooks, RETURN_NOTIFY } from "@/lib/leadership";
 // first, then the line, then where it comes from and the way onward.
 //
 // THE ONE ACTION is "Know when it lands", the mailto from app/the-return/page.tsx, for The Return. The
-// other three say only that they are in preparation: no dates, and no promise beyond that.
+// other three say only that they are complete in manuscript (2026-11-28, on the operator's word):
+// no dates, and no promise beyond that.
 
 export const metadata: Metadata = share("/leadership", {
   title: "Leadership",
@@ -37,8 +38,8 @@ export default function Leadership() {
             A Living Philosophy
           </Link>
           {" "}out of the study and onto the floor: written for leaders in the thick of the work, and
-          made to be practiced, not just understood. The Return is nearly ready. The other three are in
-          preparation.
+          made to be practiced, not just understood. The Return is nearly ready. The other three are complete
+          in manuscript.
         </p>
       </section>
 
@@ -63,7 +64,7 @@ export default function Leadership() {
             </div>
             <div className="flex flex-col justify-center">
               <p className="text-xs font-medium uppercase tracking-[0.18em] text-muted">
-                {b.ready ? "Nearly ready" : "In preparation"}
+                {b.ready ? "Nearly ready" : "In manuscript"}
               </p>
               <h2 className="mt-2 font-serif text-3xl leading-tight text-ink">{b.title}</h2>
               <p className="mt-3 font-serif text-xl font-light italic leading-relaxed text-ink">

@@ -17,7 +17,7 @@ import { share } from "@/lib/share";
 export const metadata: Metadata = share("/about", {
   title: "About",
   description:
-    "C. T. Herndon has spent his career leading people in industrial manufacturing, and before that served in military intelligence with the U.S. Army. The Resonance Institute is his studio in Huntington Beach, California: A Living Philosophy and the leadership books drawn from it, the research behind MORIS, VERUS, novels, screen work and Pivot Labs. Not a lab, and no venture funding.",
+    "C. T. Herndon spent twenty-five years leading people in industrial manufacturing, up to president and COO of a 25-plant building-products business, and served as a U.S. Army military intelligence officer. The Resonance Institute is his studio in Huntington Beach, California: A Living Philosophy and the leadership books drawn from it, the research behind MORIS, VERUS, novels, screen work and Pivot Labs. Not a lab, and no venture funding.",
 });
 
 const link = "text-accent underline decoration-line hover:decoration-accent";
@@ -34,9 +34,9 @@ export default function About() {
       <section className="space-y-5 border-t border-line pt-10 text-lg leading-relaxed text-ink">
         <h2 className="font-serif text-2xl text-ink">C. T. Herndon</h2>
         <p>
-          C. T. Herndon is the founder of The Resonance Institute. He has spent his career leading
-          people in industrial manufacturing, most recently running a manufacturing division, and
-          before that served in military intelligence with the U.S. Army, including Desert Storm.
+          C. T. Herndon is the founder of The Resonance Institute. He spent twenty-five years leading
+          people in industrial manufacturing, up to president and COO of a 25-plant building-products
+          business, and served as a U.S. Army military intelligence officer, including Desert Storm.
         </p>
         <p>
           He is the author of A Living Philosophy and the leadership books drawn from it, and of the
