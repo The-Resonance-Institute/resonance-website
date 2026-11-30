@@ -130,6 +130,6 @@ export const apex: NovelSeries = {
     { n: 9, title: "Empty Chair", cover: "/novels/apex-9-v4.jpg", asin: "B0HP65D3WJ" },
     { n: 10, title: "Open Water", cover: "/novels/apex-10-v3.jpg", asin: "B0HSLV43SW" },
     { n: 11, title: "Long View", cover: "/novels/apex-11-v3.jpg", asin: "B0HSLVV5G5" },
-    { n: 12, title: "Last Watch", cover: "/novels/apex-12-v3.jpg" },
+    { n: 12, title: "Last Watch", cover: "/novels/apex-12-v3.jpg", asin: "B0H7FLHPGV" },
   ],
 };
