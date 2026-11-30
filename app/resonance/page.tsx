@@ -143,14 +143,33 @@ export default function Philosophy() {
             {listening.reduce((sum, l) => sum + l.episodes, 0)} episodes, more than a
             hundred hours. Each volume&rsquo;s page links its own playlist.
           </p>
-          <a
-            href={LISTEN_CHANNEL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-ink"
-          >
-            Listen on YouTube <span aria-hidden>&rarr;</span>
-          </a>
+          {/* ASK MORIS, BESIDE THE READINGS, 2026-11-30, on the operator's word: "add the links" and
+              "it should be fairly prominent". This overrides the 2026-11-04 rule that askmoris.ai is
+              linked from /research only: Ask MORIS is now the philosophy's companion, so it is linked
+              where people meet the philosophy. A plain outbound anchor, as test_books_first requires. */}
+          <p className="mt-4 max-w-xl leading-relaxed text-muted">
+            Or bring it something you are weighing. Ask MORIS answers from these
+            twelve volumes, shows what carried the weight, and quotes the chapter
+            that speaks to it.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a
+              href={LISTEN_CHANNEL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-ink"
+            >
+              Listen on YouTube <span aria-hidden>&rarr;</span>
+            </a>
+            <a
+              href="https://askmoris.ai"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-accent px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:bg-accent hover:text-white"
+            >
+              Ask the philosophy <span aria-hidden>&#8599;</span>
+            </a>
+          </div>
         </div>
         <div className="mx-auto w-52 sm:w-full">
           <div className="relative aspect-[2/3] overflow-hidden rounded-xl border border-line shadow-md">

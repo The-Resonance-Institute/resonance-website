@@ -43,8 +43,10 @@ import { share } from "@/lib/share";
 // THE REBUILD, 2026-11-04, on the operator's word (the approved build map). The front door now
 // covers the whole body of work: the headline stays, the approved description follows it WORD FOR
 // WORD, and the cards sit under it in menu order: Philosophy and leadership, Research, VERUS,
-// Novels, and Film & TV across the full width (2026-11-04). Ask MORIS is no longer a card here; it is linked from /research only, like every outside
-// site from the page about it. The closing line drops "One author, one substrate", which no longer
+// Novels, and Film & TV across the full width (2026-11-04). Ask MORIS is no longer a card here. It was
+// linked from /research only until 2026-11-30, when the operator made it the philosophy's companion and
+// asked for it to be prominent: it is now also linked from the Philosophy card, /resonance and every
+// volume page. The closing line drops "One author, one substrate", which no longer
 // describes the range. Since this rebuild the guarded series line is carried by app/layout.tsx and
 // app/resonance/page.tsx only: the operator ruled that its paragraph appears on /resonance alone.
 //
@@ -100,6 +102,11 @@ export default function Home() {
               <Link href="/resonance" className={go}>
                 Enter the philosophy <span aria-hidden>&rarr;</span>
               </Link>
+              {/* ASK MORIS, 2026-11-30, on the operator's word: the philosophy's companion, linked from
+                  the philosophy's own card. A plain outbound anchor, as test_books_first requires. */}
+              <a href="https://askmoris.ai" target="_blank" rel="noopener noreferrer" className={go}>
+                Ask the philosophy <span aria-hidden>&#8599;</span>
+              </a>
               <Link href="/leadership" className={go}>
                 The leadership books <span aria-hidden>&rarr;</span>
               </Link>

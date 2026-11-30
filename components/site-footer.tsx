@@ -3,7 +3,7 @@ import Link from "next/link";
 // THE FOOTER HOLDS THREE THINGS, 2026-11-04 (the approved build map): the copyright line, the privacy
 // page and the contact address. It no longer repeats the header, and it holds NO LIST OF OTHER SITES:
 // each outside site is linked only from the page about it (verusops.com from VERUS, askmoris.ai from
-// Research, jackmaddoxbooks.com from Novels, YouTube from Pivot Labs). It renders from the root
+// Research and, since 2026-11-30, the philosophy pages, jackmaddoxbooks.com from Novels, YouTube from Pivot Labs). It renders from the root
 // layout, so every page carries it, the philosophy's volume pages included.
 //
 // WHAT A THUMB NEEDS (2026-09-23). py-3 on each link makes the target about 44 pixels on a phone, and

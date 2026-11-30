@@ -10,8 +10,8 @@ import { share } from "@/lib/share";
 // names the novels, the screen work and Pivot Labs as well. The series line ("Four trilogies, twelve
 // volumes...") is no longer here: by the same decision it appears on /resonance alone.
 //
-// Outside sites are linked only from the page about them, so Ask MORIS is reached from /research and
-// is named here without a link. VERUS keeps its link: VERUS has no page on this site, so its own site
+// Outside sites are linked from the pages about them, so Ask MORIS is reached from /research and,
+// since 2026-11-30, the philosophy pages, and is named here without a link. VERUS keeps its link: VERUS has no page on this site, so its own site
 // is the page about it.
 
 export const metadata: Metadata = share("/about", {

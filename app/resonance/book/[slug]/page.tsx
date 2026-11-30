@@ -94,21 +94,40 @@ export default async function BookPage({
               </p>
             )}
             {/* LISTEN, 2026-11-20: only for a volume with a playlist in lib/listen.ts. */}
-            {listen && (
-              <div className="mt-6">
+            {/* ASK MORIS ON EVERY VOLUME, 2026-11-30, on the operator's word ("add the links", "fairly
+                prominent"), beside the reading. Overrides the 2026-11-04 /research-only rule; see
+                app/resonance/page.tsx. Shown on every volume, with or without a playlist. */}
+            <div className="mt-6">
+              <div className="flex flex-wrap gap-3">
+                {listen && (
+                  <a
+                    href={listen.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-ink"
+                  >
+                    Listen on YouTube <span aria-hidden>&rarr;</span>
+                  </a>
+                )}
                 <a
-                  href={listen.href}
+                  href="https://askmoris.ai"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-ink"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-accent px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:bg-accent hover:text-white"
                 >
-                  Listen on YouTube <span aria-hidden>&rarr;</span>
+                  Ask the philosophy <span aria-hidden>&#8599;</span>
                 </a>
+              </div>
+              {listen && (
                 <p className="mt-2 text-sm text-muted">
                   Read aloud in full: {listen.episodes} episodes, {listen.runtime}.
                 </p>
-              </div>
-            )}
+              )}
+              <p className="mt-2 text-sm text-muted">
+                Bring it something you are weighing: Ask MORIS answers from this
+                philosophy and quotes the chapter that speaks to it.
+              </p>
+            </div>
           </div>
         </div>
       </section>

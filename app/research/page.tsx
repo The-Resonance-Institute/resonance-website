@@ -157,8 +157,8 @@ export default function Research() {
             </p>
           </Link>
 
-          {/* ASK MORIS MOVED HERE FROM THE HEADER, 2026-11-04 (the approved build map). This is the
-              one place on the site that links it: an outbound anchor in a new tab, because there is
+          {/* ASK MORIS MOVED HERE FROM THE HEADER, 2026-11-04 (the approved build map). It was the
+              one place on the site that linked it until 2026-11-30 (now also the philosophy pages): an outbound anchor in a new tab, because there is
               one instance and it runs at askmoris.ai. The wording is the home page card it had. */}
           <a
             href="https://askmoris.ai"
