@@ -47,7 +47,7 @@ const trilogies: Trilogy[] = [
   {
     numeral: "I",
     name: "Resonance",
-    line: "How a leader comes into tune: with themselves, with the people around them, and with those not yet born.",
+    line: "How a person comes into tune: with themselves, with the people around them, and with those not yet born.",
     art: "/trilogies/resonance.jpg",
     books: [
       { n: 1, title: "Echoes of the Unseen", scale: "The self" },
@@ -69,7 +69,7 @@ const trilogies: Trilogy[] = [
   {
     numeral: "III",
     name: "Time",
-    line: "Leading inside something we cannot stop: attention, patience, memory, and bequest across three timescales.",
+    line: "Living inside something we cannot stop: attention, patience, memory, and bequest across three timescales.",
     art: "/trilogies/time.jpg",
     books: [
       { n: 7, title: "The Sands of Life", scale: "The self" },
@@ -109,8 +109,8 @@ export default function Philosophy() {
           </h1>
           <p className="mt-6 max-w-xl font-serif text-xl font-light leading-relaxed text-ink">
             Four trilogies, twelve volumes, approximately one million words.
-            Complete. A philosophy of leadership worked at three scales, self,
-            community and world, across four domains. Every volume stands alone;
+            Complete. A philosophy of how a person lives, worked at three scales,
+            self, community and world, across four domains. Every volume stands alone;
             together they make one patient argument.
           </p>
           {/* PUBLICATION, 2026-11-04, on the operator's word (the approved build map). The 2026-10-07
@@ -251,7 +251,7 @@ export default function Philosophy() {
       <section className="mt-12 border-t border-line pt-10">
         <p className="max-w-2xl leading-relaxed text-muted">
           The work was written for anyone who
-          knows that leadership and relationship are more than a seven-step program
+          knows that a life and its relationships are more than a seven-step program
           or a handful of hacks, that they are the long work of connecting at every
           level and tending the relationships around you.
         </p>
