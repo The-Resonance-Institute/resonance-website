@@ -98,8 +98,8 @@ export const aegis: NovelSeries = {
     { n: 11, title: "The Walls of Ur", cover: "/novels/aegis-11-v3.jpg", asin: "B0HQB73G55" },
     { n: 12, title: "The Sleepless Box", cover: "/novels/aegis-12-v3.jpg", asin: "B0HQXNNLPQ" },
     { n: 13, title: "The Eye of Paro", cover: "/novels/aegis-13-v3.jpg", asin: "B0GX2R2PQ4" },
-    { n: 14, title: "The Widow’s Chime", cover: "/novels/aegis-14-v3.jpg" },
-    { n: 15, title: "The Tally of Eridu", cover: "/novels/aegis-15-v3.jpg" },
+    { n: 14, title: "The Widow’s Chime", cover: "/novels/aegis-14-v3.jpg", asin: "B0HTKKFSW8" },
+    { n: 15, title: "The Tally of Eridu", cover: "/novels/aegis-15-v3.jpg", asin: "B0HTKK8R5S" },
   ],
 };
 
