@@ -8,7 +8,7 @@ import { seasons } from "@/lib/pivot-labs";
 
 // FILM & TV, 2026-11-04 (the approved build map, then the operator's word that the screen work and
 // Pivot Labs were buried under "Stories"). Its own header entry. The page opens with Pivot Labs, the
-// one thing a visitor can watch today, then the four original projects for producers, agents and
+// one thing a visitor can watch today, then the original project for producers, agents and
 // studios: key art, format, tagline, the hook, and what is written. The one action for a project is
 // "Request the pitch". The decks, bibles and scripts are never on the site; see lib/screen.ts.
 
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ...share("/screen", {
   title: "Film & TV",
   description:
-    "Pivot Labs, an animated mockumentary on YouTube, and four original projects for film and television by C. T. Herndon: AEGIS, The Unfinished, Alma Mater and The Alcott.",
+    "Pivot Labs, an animated mockumentary on YouTube, and The Unfinished, an original feature film by C. T. Herndon.",
 }),
   robots: { index: false, follow: false },
 };
@@ -35,8 +35,8 @@ export default function FilmAndTv() {
       <section className="pt-8 pb-10">
         <h1 className="font-serif text-4xl leading-tight text-ink sm:text-5xl">Film &amp; TV</h1>
         <p className="mt-5 max-w-2xl font-serif text-xl font-light leading-relaxed text-ink">
-          An animated series you can watch today, and four original projects for film and
-          television, all written by C. T. Herndon.
+          An animated series you can watch today, and an original feature film written by
+          C. T. Herndon.
         </p>
       </section>
 

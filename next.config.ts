@@ -53,6 +53,13 @@ const nextConfig: NextConfig = {
   // going dark. Retire this entry only once the old URL stops being requested.
   async redirects() {
     return [
+      // THREE FILM AND TV PROJECTS LEFT THIS SITE, 2026-12-18. Their old lookbook addresses go to /screen here, never to
+      // the other site: a redirect would publicly tie the two together. TEMPORARY, like every redirect in this file.
+      {
+        source: "/lookbook/:project(aegis|alcott|alma-mater)",
+        destination: "/screen",
+        permanent: false,
+      },
       // VERUS IS BACK ON THIS SITE, 2026-11-25, on the operator's word (its first pilot is agreed, so it no longer
       // needs to be kept apart): the header, the front page and About link to www.verusops.com again, and every
       // old /verus address forwards there, to its own page where one exists. TEMPORARY, like every redirect here.

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { share } from "@/lib/share";
 
 export const metadata: Metadata = {
-  ...share("/lookbook", { title: "Lookbooks", description: "Lookbooks for the four original Film & TV projects by C. T. Herndon." }),
+  ...share("/lookbook", { title: "Lookbooks", description: "The lookbook for The Unfinished, a film by C. T. Herndon." }),
   robots: { index: false, follow: false },
 };
 
@@ -11,36 +11,12 @@ type Banner = { kind: string; top: string; big: string; sub: string };
 
 const slate: { href: string; title: string; form: string; line: string; ready: boolean; cover?: string; banner?: Banner }[] = [
   {
-    href: "/lookbook/aegis",
-    title: "AEGIS",
-    form: "One-hour drama · 10 episodes written",
-    line: "A covert museum unit hunts a relic that steals human speech.",
-    ready: true,
-    cover: "/lookbook/aegis/hero-mask.jpg",
-  },
-  {
     href: "/lookbook/unfinished",
     title: "The Unfinished",
     form: "Feature · 97 pages",
     line: "Is suffering a human right?",
     ready: true,
     cover: "/lookbook/unfinished/card.jpg",
-  },
-  {
-    href: "/lookbook/alma-mater",
-    title: "Alma Mater",
-    banner: { kind: "alma", top: "Arkansas Valley Miners", big: "4–8", sub: "Beat Arkansas 30–27" },
-    form: "One-hour drama · 10 episodes written",
-    line: "The worst program in the SEC, a broken Hall of Famer, and a walk-on nobody wanted.",
-    ready: true,
-  },
-  {
-    href: "/lookbook/alcott",
-    title: "The Alcott",
-    banner: { kind: "alcott", top: "The Alcott", big: "A Founder Community", sub: "Est. 1924 · Mid-Market" },
-    form: "Half-hour comedy · pilot",
-    line: "Everyone's building the future. Nobody can make rent.",
-    ready: true,
   },
 ];
 
