@@ -156,10 +156,10 @@ export default function Home() {
 
           <div className={card}>
             <p className={eyebrow}>Novels</p>
-            <h3 className={heading}>Unresolved, AEGIS and APEX</h3>
+            <h3 className={heading}>Unresolved, AEGIS, APEX and Alcyone</h3>
             <p className={lead}>
-              The Unresolved trilogy, literary science fiction by C. T. Herndon. And the AEGIS and
-              APEX thrillers, written as Jack Maddox. Every published book is on Amazon.
+              The Unresolved trilogy, literary science fiction by C. T. Herndon. And the AEGIS,
+              APEX and Alcyone thrillers, written as Jack Maddox. Every published book is on Amazon.
             </p>
             <div className="mt-4 flex flex-wrap gap-x-5">
               <Link href="/novels" className={go}>

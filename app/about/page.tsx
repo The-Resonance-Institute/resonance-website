@@ -40,7 +40,7 @@ export default function About() {
         </p>
         <p>
           He is the author of A Living Philosophy and the leadership books drawn from it, and of the
-          Unresolved trilogy. As Jack Maddox, he writes the AEGIS and APEX thrillers. He lives in
+          Unresolved trilogy. As Jack Maddox, he writes the AEGIS, APEX and Alcyone thrillers. He lives in
           Southern California.
         </p>
       </section>
@@ -91,7 +91,7 @@ export default function About() {
             <Link href="/novels" className={link}>
               Novels
             </Link>
-            : the Unresolved trilogy, and the AEGIS and APEX thrillers written as Jack Maddox.
+            : the Unresolved trilogy, and the AEGIS, APEX and Alcyone thrillers written as Jack Maddox.
           </li>
           {/* The film and TV projects and Pivot Labs: HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"). */}
         </ul>

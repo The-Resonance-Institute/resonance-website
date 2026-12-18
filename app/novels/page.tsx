@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { share } from "@/lib/share";
-import { amazon, aegis, apex, unresolved, type Novel, type NovelSeries } from "@/lib/novels";
+import { amazon, aegis, apex, alcyone, unresolved, type Novel, type NovelSeries } from "@/lib/novels";
 
 const SHOW_SCREEN = false;
 
@@ -12,7 +12,7 @@ const SHOW_SCREEN = false;
 // the Jack Maddox books link straight to Amazon too, so a buyer never has to go through another site.
 //
 // "COMING SOON" IS ALLOWED HERE AND ONLY HERE, by the same decision: the books not yet live (since
-// 2026-11-10: AEGIS 13 to 15 and APEX 8 to 12) show their covers marked as coming, with no buy link
+// 2026-11-10: AEGIS 13 to 15 and APEX 8 to 12; since 2026-12-18 Alcyone 1 and 2) show their covers marked as coming, with no buy link
 // until they are live. The phrase is exempted for
 // this file by name in tests/test_books_first.py; the philosophy's own publication guard is unchanged.
 //
@@ -21,7 +21,7 @@ const SHOW_SCREEN = false;
 export const metadata: Metadata = share("/novels", {
   title: "Novels",
   description:
-    "The Unresolved trilogy by C. T. Herndon, and the AEGIS and APEX thrillers by Jack Maddox, his pen name for thrillers. Every published book is on Amazon.",
+    "The Unresolved trilogy by C. T. Herndon, and the AEGIS, APEX and Alcyone thrillers by Jack Maddox, his pen name for thrillers. Every published book is on Amazon.",
 });
 
 const buy =
@@ -139,6 +139,7 @@ export default function Novels() {
         </p>
         <Shelf series={aegis} />
         <Shelf series={apex} />
+        <Shelf series={alcyone} />
         <p className="mt-12 text-sm text-muted">
           More at{" "}
           <a

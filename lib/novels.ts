@@ -133,3 +133,20 @@ export const apex: NovelSeries = {
     { n: 12, title: "Last Watch", cover: "/novels/apex-12-v3.jpg", asin: "B0H7FLHPGV" },
   ],
 };
+
+// THE ORDER OF ALCYONE, 2026-12-18, on the operator's word: a twelve-book series under the Jack Maddox
+// name, the same list jackmaddoxbooks.com carries. Books 1 and 2 are uploaded to KDP and in review, so
+// they show as coming soon with no buy link until the ASINs arrive; the rest are added here, one at a
+// time, as each is uploaded. The spelling is ALCYONE (the Pleiades star), as on the covers.
+export const alcyone: NovelSeries = {
+  slug: "alcyone",
+  name: "The Order of Alcyone",
+  kicker: "Historical mystery thrillers",
+  tagline: "Ancient objects. Modern forgeries. And the stars.",
+  summary:
+    "Wren Calder was a forger at seventeen and under arrest at nineteen. Now she is the examiner the police send for when a priceless object turns up and nobody can say whether it is real. Behind every impossible object is a quiet order of archivists who never destroy anything. They only correct it. Twelve books, each built on a real mystery from history.",
+  books: [
+    { n: 1, title: "The Missing Arc", cover: "/novels/alcyone-1.jpg" },
+    { n: 2, title: "The Erased Star", cover: "/novels/alcyone-2.jpg" },
+  ],
+};
