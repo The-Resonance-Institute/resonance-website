@@ -17,7 +17,7 @@ import { share } from "@/lib/share";
 export const metadata: Metadata = share("/about", {
   title: "About",
   description:
-    "C. T. Herndon spent twenty-five years leading people in industrial manufacturing, up to president and COO of a 25-plant building-products business, and served as a U.S. Army military intelligence officer. The Resonance Institute is his studio in Huntington Beach, California: A Living Philosophy and the leadership books drawn from it, the research behind MORIS, VERUS, novels, screen work and Pivot Labs. Not a lab, and no venture funding.",
+    "C. T. Herndon spent twenty-five years leading people in industrial manufacturing, up to president and COO of a 25-plant building-products business, and served as a U.S. Army military intelligence officer. The Resonance Institute is his studio in Huntington Beach, California: A Living Philosophy and the leadership books drawn from it, the research behind MORIS, VERUS and the Unresolved novels. Not a lab, and no venture funding.",
 });
 
 const link = "text-accent underline decoration-line hover:decoration-accent";
@@ -40,8 +40,7 @@ export default function About() {
         </p>
         <p>
           He is the author of A Living Philosophy and the leadership books drawn from it, and of the
-          Unresolved trilogy. As Jack Maddox, he writes the AEGIS, APEX and Alcyone thrillers. He lives in
-          Southern California.
+          Unresolved trilogy. He lives in Southern California.
         </p>
       </section>
 
@@ -91,7 +90,7 @@ export default function About() {
             <Link href="/novels" className={link}>
               Novels
             </Link>
-            : the Unresolved trilogy, and the AEGIS, APEX and Alcyone thrillers written as Jack Maddox.
+            : the Unresolved trilogy.
           </li>
           {/* The film and TV projects and Pivot Labs: HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv stuff for now on the website", "including pivot labs"). */}
         </ul>

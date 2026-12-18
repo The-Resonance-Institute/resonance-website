@@ -49,7 +49,6 @@ export const screenProjects: ScreenProject[] = [
     written: ["Season one: all ten episodes written, 620 pages"],
     art: "/screen/aegis.jpg",
     lookbook: "/lookbook/aegis",
-    source: { href: "/novels#aegis", label: "Based on the AEGIS novels by Jack Maddox" },
   },
   {
     slug: "the-unfinished",

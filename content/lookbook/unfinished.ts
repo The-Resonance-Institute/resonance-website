@@ -532,7 +532,7 @@ export const production = [
 
 export const creator = {
   body: [
-    "C. T. Herndon wrote the Unresolved trilogy this film adapts. As Jack Maddox, he writes the AEGIS novels.",
+    "C. T. Herndon wrote the Unresolved trilogy this film adapts.",
     "He has run a $500 million manufacturing business, founded AI companies, and played Division I college baseball at Coastal Carolina University. He knows what a well-meaning system looks like from the inside, which is why the one in this film is never a monster.",
   ],
   position: "The script is finished at 97 pages. The ending is closed. Three published novels stand behind it.",

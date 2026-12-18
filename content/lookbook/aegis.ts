@@ -1,4 +1,4 @@
-// AEGIS lookbook content. Source of truth for facts: Jack Maddox Books\SCREENPLAY
+// AEGIS lookbook content. Source of truth for facts: the author's SCREENPLAY folder
 // (AEGIS_PITCH.md, SEASON_ONE_BEATS.md, AEGIS_TIMELINE.md, the ten .fountain scripts)
 // and the book copy in cover_blurbs.json / cover_books_extra.json / cover_taglines.json.
 // Edit here; the page reads everything from this file.
@@ -6,7 +6,7 @@
 export const aegis = {
   title: "AEGIS",
   kicker: "A television series",
-  credit: "Created by C. T. Herndon · Based on the AEGIS novels by Jack Maddox",
+  credit: "Created by C. T. Herndon · Based on the AEGIS novels",
   tagline: "The weapon is silence.",
   logline:
     "A covert museum unit hunts a fifth-century relic that steals human speech, led by a man who has spent thirty years furious at the customs officer who let a smuggler through on a Friday: his father, who is now on the team.",
@@ -474,7 +474,6 @@ export const production = [
 
 export const creator = {
   body: [
-    "C. T. Herndon writes fiction as Jack Maddox: the fifteen-book AEGIS series and the twelve-book Apex Directive series.",
     "He has run a $500 million manufacturing business, founded AI companies, and played Division I college baseball. He builds worlds all the way to the last page.",
   ],
   position:

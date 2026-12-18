@@ -34,7 +34,6 @@ export default function Shelf({ books }: { books: Book[] }) {
                       <span className="book-plain">
                         <span className="book-plain-n">Book {b.n}</span>
                         <span className="book-plain-title">{b.title}</span>
-                        <span className="book-plain-by">Jack Maddox</span>
                       </span>
                     )}
                   </button>

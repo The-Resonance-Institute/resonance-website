@@ -54,7 +54,7 @@ import { share } from "@/lib/share";
 // The operator approved this exact paragraph on 2026-11-04; tests/test_books_first.py exempts that
 // one sentence, verbatim, and nothing else on this page.
 const DESCRIPTION =
-  "A philosophy of how a person stands toward the world, and books for working leaders. Research into the conscience AI models acquire in training, and whether it can be deliberately authored and verified. VERUS, operational intelligence for industry: an analyst, a data scientist and a project manager that never go home. Novels, and original scripts for film and television. Many mediums, one living philosophy: how we live, act and play.";
+  "A philosophy of how a person stands toward the world, and books for working leaders. Research into the conscience AI models acquire in training, and whether it can be deliberately authored and verified. VERUS, operational intelligence for industry: an analyst, a data scientist and a project manager that never go home. Novels. One living philosophy: how we live, act and play.";
 
 export const metadata: Metadata = share("", {
   title: "The Resonance Institute",
@@ -156,10 +156,10 @@ export default function Home() {
 
           <div className={card}>
             <p className={eyebrow}>Novels</p>
-            <h3 className={heading}>Unresolved, AEGIS, APEX and Alcyone</h3>
+            <h3 className={heading}>The Unresolved trilogy</h3>
             <p className={lead}>
-              The Unresolved trilogy, literary science fiction by C. T. Herndon. And the AEGIS,
-              APEX and Alcyone thrillers, written as Jack Maddox. Every published book is on Amazon.
+              Literary science fiction by C. T. Herndon: a gentle system has solved every problem,
+              and three novels follow the people who refuse it. Every published book is on Amazon.
             </p>
             <div className="mt-4 flex flex-wrap gap-x-5">
               <Link href="/novels" className={go}>
