@@ -24,6 +24,8 @@ export type Novel = {
   // IN DEVELOPMENT, 2026-11-10 (operator): a book not yet in the upload queue says so instead of
   // "Coming soon". Books with neither an asin nor this mark are coming soon.
   status?: "development";
+  // A dated release, shown in place of "Coming soon": "February 2027".
+  coming?: string;
   tagline?: string;
   hook?: string;
 };
@@ -148,5 +150,20 @@ export const alcyone: NovelSeries = {
   books: [
     { n: 1, title: "The Missing Arc", cover: "/novels/alcyone-1.jpg" },
     { n: 2, title: "The Erased Star", cover: "/novels/alcyone-2.jpg" },
+  ],
+};
+
+// THE PELAGOS FILES, 2026-12-18, on the operator's word: sea adventures under the Jack Maddox name.
+// Book 1 is shown with its cover and the month the author gave, February 2027, with no buy link until
+// it is live. Only the first book is listed; the series has no stated length, so none is claimed.
+export const pelagos: NovelSeries = {
+  slug: "pelagos",
+  name: "The Pelagos Files",
+  kicker: "Sea adventures",
+  tagline: "What the deep has kept.",
+  summary:
+    "Sea adventures about a husband and wife team, a salvage diver and an underwater archaeologist, who hunt the treasures the deep has kept and would die for each other without making a speech about it.",
+  books: [
+    { n: 1, title: "The Burning Island", cover: "/novels/pelagos-1.jpg", coming: "February 2027" },
   ],
 };

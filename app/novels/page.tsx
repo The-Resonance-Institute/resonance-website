@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { share } from "@/lib/share";
-import { amazon, aegis, apex, alcyone, unresolved, type Novel, type NovelSeries } from "@/lib/novels";
+import { amazon, aegis, apex, alcyone, pelagos, unresolved, type Novel, type NovelSeries } from "@/lib/novels";
 
 const SHOW_SCREEN = false;
 
@@ -21,7 +21,7 @@ const SHOW_SCREEN = false;
 export const metadata: Metadata = share("/novels", {
   title: "Novels",
   description:
-    "The Unresolved trilogy by C. T. Herndon, and the AEGIS, APEX and Alcyone thrillers by Jack Maddox, his pen name for thrillers. Every published book is on Amazon.",
+    "The Unresolved trilogy by C. T. Herndon, and the AEGIS, APEX, Alcyone and Pelagos thrillers and adventures by Jack Maddox, his pen name for thrillers. Every published book is on Amazon.",
 });
 
 const buy =
@@ -81,7 +81,7 @@ function Shelf({ series }: { series: NovelSeries }) {
                 </p>
               ) : (
                 <p className="mt-1.5 self-start rounded-full bg-accent-soft px-2.5 py-0.5 text-[0.65rem] font-medium uppercase tracking-[0.18em] text-accent">
-                  Coming soon
+                  {b.coming ? `Coming ${b.coming}` : "Coming soon"}
                 </p>
               )
             )}
@@ -140,6 +140,7 @@ export default function Novels() {
         <Shelf series={aegis} />
         <Shelf series={apex} />
         <Shelf series={alcyone} />
+        <Shelf series={pelagos} />
         <p className="mt-12 text-sm text-muted">
           More at{" "}
           <a
