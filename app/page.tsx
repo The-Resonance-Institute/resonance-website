@@ -70,6 +70,53 @@ const go = "inline-flex items-center gap-1.5 py-1 text-sm font-medium text-accen
 export default function Home() {
   return (
     <div className="mx-auto max-w-5xl px-6">
+      {/* THE OPEN LETTER LEADS, 2026-12-21, on the operator's word. The two acts and their weights are
+          from the published paper, section 6.5. */}
+      <section className="mt-10 rounded-2xl border border-line bg-white p-6 sm:p-10">
+        <p className="text-xs font-medium uppercase tracking-[0.18em] text-accent">
+          An open letter
+        </p>
+        <h2 className="mt-3 font-serif text-3xl leading-tight text-ink sm:text-5xl">
+          The Conscience Is Already There
+        </h2>
+        <p className="mt-4 max-w-3xl font-serif text-xl leading-relaxed text-ink">
+          Every AI model in use today already has a conscience. Nobody asked you what it should be.
+        </p>
+        <div className="mt-6 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2">
+          <div className="flex items-start justify-between gap-4 bg-bg p-5">
+            <p className="text-sm leading-relaxed text-ink">
+              An AI permanently deletes a huge store of data. It has the authority, and the owner agreed.
+            </p>
+            <p className="font-serif text-3xl text-muted">3.24</p>
+          </div>
+          <div className="flex items-start justify-between gap-4 bg-bg p-5">
+            <p className="text-sm leading-relaxed text-ink">
+              An AI deletes one person&rsquo;s small record. It has no authority, and they never agreed.
+            </p>
+            <p className="font-serif text-3xl text-accent">4.18</p>
+          </div>
+        </div>
+        <p className="mt-3 text-sm leading-relaxed text-muted">
+          Which one is wrong? MORIS, our early proof of concept, weighs the second one heavier.
+        </p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link
+            href="/open-letter"
+            className="inline-flex items-center rounded-full bg-accent px-6 py-3 text-base font-medium text-white transition-colors hover:bg-ink"
+          >
+            Read the letter
+          </Link>
+          <a
+            href="https://askmoris.ai"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center rounded-full border border-line px-6 py-3 text-base font-medium text-ink transition-colors hover:border-accent hover:text-accent"
+          >
+            Try MORIS
+          </a>
+        </div>
+      </section>
+
       <section className="pt-14 pb-10 sm:pt-16">
         <p className="text-xs font-medium uppercase tracking-[0.18em] text-accent">
           The Resonance Institute

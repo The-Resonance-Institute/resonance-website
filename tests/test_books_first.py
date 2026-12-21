@@ -65,7 +65,9 @@ UNLISTED = ("public/d",)
 # That is stated rather than left to be discovered: they are the generated edition of record, not
 # authored site copy, and the ruling that exempts the zone would exempt them on the same grounds.
 # They ARE scanned by tests/test_no_mechanism_here.py, which walks every tracked file.
-VOCAB_EXEMPT = ("app/research/",)
+# THE OPEN LETTER IS SERVED AGAIN, 2026-12-21, on the operator's word ("Build and push it"). A new signed
+# letter at /open-letter, exempt on the same argument. Two named zones now, and no others.
+VOCAB_EXEMPT = ("app/research/", "app/open-letter/")
 SUFFIXES = {".tsx", ".ts", ".html", ".css", ".mts"}
 
 # Phrases the pivot removed. Matched case-insensitively on live source only.
@@ -79,8 +81,14 @@ BANNED = ("artificial conscience", "agentic", "a conscience", "the conscience",
 # goes red again, which is the point.
 APPROVED_SENTENCES = {
     "app/page.tsx": ("Research into the conscience AI models acquire in training, and whether it "
-                     "can be deliberately authored and verified.",),
+                     "can be deliberately authored and verified.",
+                     # The letter's lead on the home page, 2026-12-21, matched whole.
+                     "An open letter\n",
+                     "The Conscience Is Already There",
+                     "Every AI model in use today already has a conscience. Nobody asked you what it "
+                     "should be."),
 }
+# The menu's own label for the letter, 2026-12-21, is in content/nav.json, which is not scanned.
 
 
 def strip_comments(text: str) -> str:
@@ -133,13 +141,13 @@ def test_the_removed_vocabulary_does_not_come_back():
         + "; ".join(hits))
 
 
-def test_the_vocabulary_exemption_covers_exactly_one_zone_and_it_exists():
+def test_the_vocabulary_exemption_covers_exactly_two_zones_and_they_exist():
     """An exemption nobody can see the edges of is a hole. These are the edges.
 
     It is one zone rather than one file from 2026-10-10, because the research section is three pages
-    and is meant to grow. The count still has to be one: a second entry is a second argument, and
-    that is the operator's to make, not an edit."""
-    assert len(VOCAB_EXEMPT) == 1, (
+    and is meant to grow. The second is the open letter, on the operator's word, 2026-12-21. A third
+    entry is a third argument, and that is the operator's to make, not an edit."""
+    assert len(VOCAB_EXEMPT) == 2, (
         "the vocabulary exemption grew. Each addition is an operator decision about what a visitor "
         f"may read on this site, not an edit: {VOCAB_EXEMPT}")
     for rel in VOCAB_EXEMPT:
@@ -316,10 +324,8 @@ def test_the_sitemap_lists_no_removed_route():
                  if p.startswith("/compliance")
                  or (p.startswith("/moris") and p not in {"/moris/chat", "/moris/pair"})}
     assert not forbidden, f"the sitemap still lists removed routes: {sorted(forbidden)}"
-    # THE OPEN LETTER LEFT THE SITEMAP ON 2026-10-10 and /research took its place. Its URL forwards,
-    # so listing it would advertise a redirect.
-    assert "/open-letter" not in paths, (
-        "the open letter is retired and forwards to /research; it must not be in the sitemap")
+    # THE OPEN LETTER left the sitemap on 2026-10-10 and came back on 2026-12-21 with the new letter.
+    assert "/open-letter" in paths, "the open letter is served and in the header but not in the sitemap"
     for required in ("/research", "/research/paper", "/research/appendices"):
         assert required in paths, f"the research section is navigable but {required} is not listed"
 
@@ -349,7 +355,8 @@ def test_no_live_page_links_to_a_route_that_was_removed():
     # /open-letter REJOINED this tuple on 2026-10-10. It was removed on 2026-10-02 when the letter
     # became a served, listed route; the research section replaced it, so a live page linking to it
     # would be linking at a redirect again.
-    removed_prefixes = ("/moris", "/compliance", "/open-letter")
+    # /open-letter LEFT it again on 2026-12-21: the new letter is a served, listed route.
+    removed_prefixes = ("/moris", "/compliance")
     # 2026-09-23: /moris/chat and /moris/pair are no longer served here, so nothing
     # internal under /moris survives except a shared exchange.
     survivors: set = set()
@@ -512,7 +519,9 @@ def test_the_research_section_is_listed_and_navigable():
     # Labelled "Research" since the rebuild of 2026-11-04 (it was "MORIS Research").
     assert any(l["href"] == "/research" and l["label"] == "Research" for l in links), (
         "Research is not in content/nav.json, which is the only place the header is defined")
-    assert not any(l["href"] == "/open-letter" for l in links), "the header still lists the letter"
+    # THE LETTER IS BACK, 2026-12-21, on the operator's word: beside the research, not instead of it.
+    assert any(l["href"] == "/open-letter" and l["label"] == "Open Letter" for l in links), (
+        "the open letter is not in the header")
 
     for rel in ("app/research/page.tsx", "app/research/paper/page.tsx",
                 "app/research/appendices/page.tsx"):
@@ -524,20 +533,25 @@ def test_the_research_section_is_listed_and_navigable():
     if i != -1:
         assert "noindex" not in cfg[i:i + 220], "/research carries an X-Robots-Tag noindex"
 
-    for needle in ('source: "/open-letter"', 'source: "/open-letter/:path*"', 'source: "/letter"',
+    for needle in ('source: "/open-letter/:path+"', 'source: "/letter"',
                    "We-Built-the-Intelligence-Open-Letter.pdf"):
         assert needle in cfg, f"nothing forwards {needle}; links already sent would 404"
 
-    # EVERY old letter route lands on /research in one hop. Written as a sweep rather than four
+    # The page itself must not be redirected, and ":path*" would match the bare address.
+    for loop in ('source: "/open-letter"', 'source: "/open-letter/:path*"'):
+        assert loop not in cfg, f"{loop} would redirect the served letter away from itself"
+
+    # EVERY old letter route lands on the letter in one hop. Written as a sweep rather than four
     # assertions so that adding a fifth forwarding rule cannot quietly point somewhere else.
     for m in re.finditer(
             r'source: "(/letter|/open-letter[^"]*)",\s*destination: "([^"]+)"',
             " ".join(cfg.split())):
-        assert m.group(2) == "/research", (
-            f"{m.group(1)} forwards to {m.group(2)}, not /research. An old link must land in one hop.")
+        assert m.group(2) == "/open-letter", (
+            f"{m.group(1)} forwards to {m.group(2)}, not the letter. An old link must land in one hop.")
 
-    assert not (ROOT / "app" / "open-letter").exists(), (
-        "app/open-letter/ is still here; it was archived, not kept")
+    letter = (ROOT / "app" / "open-letter" / "page.tsx").read_text(encoding="utf-8")
+    assert "The Conscience Is Already There" in letter and "https://askmoris.ai" in letter
+    assert not re.search(r"robots:\s*\{[^}]*index:\s*false", letter), "the letter carries noindex"
 
 
 # --- the Canon is twelve volumes, 2026-09-22 -----------------------------------------------------
@@ -839,9 +853,10 @@ def test_the_header_calls_it_the_philosophy_not_the_series():
     order = [l["href"] for l in links]
     # FILM & TV HIDDEN, 2026-11-28, on the operator's word ("i think we need to hide the film and tv
     # stuff for now on the website", "including pivot labs"): six items.
-    assert order == ["/resonance", "/leadership", "/research", "https://www.verusops.com",
+    # THE OPEN LETTER RETURNS, 2026-12-21, on the operator's word: seven items, before Research.
+    assert order == ["/resonance", "/leadership", "/open-letter", "/research", "https://www.verusops.com",
                      "/novels", "/about"], f"the header is not the approved menu: {order}"
-    assert [l["label"] for l in links] == ["Philosophy", "Leadership", "Research", "VERUS",
+    assert [l["label"] for l in links] == ["Philosophy", "Leadership", "Open Letter", "Research", "VERUS",
                                            "Novels", "About"], links
 
     stale = []

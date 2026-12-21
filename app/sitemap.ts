@@ -28,6 +28,8 @@ const staticRoutes: { path: string; priority: number }[] = [
   // THE RESEARCH SECTION, 2026-10-10, replacing /open-letter in the header and here. Three pages,
   // all meant to be found: the letter that opens the research, the full paper, and the appendices.
   // The PDF is not listed; it is linked from all three pages and a crawler reaches it from them.
+  // THE OPEN LETTER RETURNS, 2026-12-21, on the operator's word: served, listed and in the header.
+  { path: "/open-letter", priority: 0.9 },
   { path: "/research", priority: 0.8 },
   { path: "/research/paper", priority: 0.8 },
   { path: "/research/appendices", priority: 0.6 },

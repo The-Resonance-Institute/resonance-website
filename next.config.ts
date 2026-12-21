@@ -120,18 +120,16 @@ const nextConfig: NextConfig = {
       // TEMPORARY, like every redirect in this file. The material is superseded, not destroyed,
       // and a permanent redirect is cached in browsers past any change of mind.
       {
+        // THE LETTER IS SERVED AGAIN, 2026-12-21: /open-letter is a page, so every older letter address
+        // (both PDFs, /letter) forwards to it in one hop. The wildcard is :path+ and not :path*,
+        // because :path* also matches the bare address and would redirect the page to itself.
         source: "/open-letter/We-Built-the-Intelligence-Open-Letter.pdf",
-        destination: "/research",
+        destination: "/open-letter",
         permanent: false,
       },
       {
-        source: "/open-letter/:path*",
-        destination: "/research",
-        permanent: false,
-      },
-      {
-        source: "/open-letter",
-        destination: "/research",
+        source: "/open-letter/:path+",
+        destination: "/open-letter",
         permanent: false,
       },
       // THE MANUSCRIPTS PAGE WAS MERGED INTO /resonance, 2026-10-07. The site had two pages
@@ -149,7 +147,7 @@ const nextConfig: NextConfig = {
       // with the rest, so it lands in one hop rather than bouncing through the retired letter.
       {
         source: "/letter",
-        destination: "/research",
+        destination: "/open-letter",
         permanent: false,
       },
       // THE GRAMMAR OF GOD TRILOGY, removed from all forward-facing series information on
